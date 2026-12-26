@@ -790,6 +790,9 @@ The Synthetic Data Vault (SDV) is an open-source Python library designed to gene
 * **Developing and Testing Data Pipelines:** Provides realistic-looking data for testing data ingestion, preprocessing, and transformation steps in an AI pipeline.
 
 SDV and similar synthetic data generation tools are becoming increasingly important for creating rich, diverse, and privacy-conscious datasets for thorough AI model testing and development.
+### 27. NeoMundi Integrations
+A set of connectors and runnable examples for measuring AI application and agent outputs. Teams can use the returned signals in their own review rules and retain measurement evidence. Live measurements use the NeoMundi API.
+- GitHub: https://github.com/neomundi-io/neomundi-integrations
 
 ---
 
